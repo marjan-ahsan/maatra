@@ -9,11 +9,10 @@ export default function Footer() {
                 <div className="footer-top">
                     <div className="footer-brand">
                         <Link to="/" className="navbar-logo">
-                            <span className="logo-text">BizFusion</span>
-                            <span className="logo-accent">X.</span>
+                            <span className="logo-text">MAATRA <span style={{ fontWeight: 300 }}>RETAIL</span></span>
                         </Link>
                         <p className="footer-desc">
-                            A premium global conglomerate driving sustainable growth and engineering the future of diverse industries.
+                            A premier culinary and lifestyle group orchestrating exceptional retail and dining experiences for the modern connoisseur.
                         </p>
                         <div className="footer-socials">
                             <a href="#" className="social-icon"><Facebook size={20} /></a>
@@ -24,37 +23,34 @@ export default function Footer() {
                     </div>
 
                     <div className="footer-links">
-                        <h4 className="footer-title">Companies</h4>
+                        <h4 className="footer-title">Portfolio</h4>
                         <ul className="footer-list">
-                            <li><Link to="/companies/tech">Tech Innovations</Link></li>
-                            <li><Link to="/companies/energy">Renewable Energy</Link></li>
-                            <li><Link to="/companies/real-estate">Real Estate</Link></li>
-                            <li><Link to="/companies/health">Health & Bio</Link></li>
+                            <li><Link to="/companies/uppercrust">UpperCrust Patisserie</Link></li>
                         </ul>
                     </div>
 
                     <div className="footer-links">
-                        <h4 className="footer-title">Resources</h4>
+                        <h4 className="footer-title">Discover</h4>
                         <ul className="footer-list">
-                            <li><Link to="/about">About Us</Link></li>
-                            <li><Link to="/sustainability">Sustainability</Link></li>
+                            <li><Link to="/about">Our Vision</Link></li>
                             <li><Link to="/careers">Careers</Link></li>
+                            <li><Link to="/press">Press & Media</Link></li>
                             <li><Link to="/contact">Contact</Link></li>
                         </ul>
                     </div>
 
                     <div className="footer-newsletter">
-                        <h4 className="footer-title">Stay Updated</h4>
-                        <p className="footer-desc">Subscribe to our newsletter for insights and group news.</p>
+                        <h4 className="footer-title">Newsletter</h4>
+                        <p className="footer-desc">Curated updates on our latest culinary releases and expansions.</p>
                         <form className="newsletter-form" onSubmit={(e) => e.preventDefault()}>
-                            <input type="email" placeholder="Enter your email" required className="newsletter-input" />
+                            <input type="email" placeholder="Your email address" required className="newsletter-input" />
                             <button type="submit" className="newsletter-btn"><ArrowRight size={20} /></button>
                         </form>
                     </div>
                 </div>
 
                 <div className="footer-bottom">
-                    <p>&copy; {new Date().getFullYear()} BizFusionX Group. All rights reserved.</p>
+                    <p>&copy; {new Date().getFullYear()} Maatra Retail Ltd. All rights reserved.</p>
                     <div className="footer-bottom-links">
                         <Link to="/privacy">Privacy Policy</Link>
                         <Link to="/terms">Terms of Service</Link>

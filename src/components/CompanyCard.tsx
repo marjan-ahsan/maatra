@@ -12,7 +12,7 @@ interface CompanyCardProps {
 
 export default function CompanyCard({ id, name, category, description, imageUrl }: CompanyCardProps) {
     return (
-        <div className="company-card group glass-panel">
+        <div className="company-card group">
             <div className="company-img-wrapper">
                 <img src={imageUrl} alt={name} className="company-img" />
                 <div className="company-category">{category}</div>
@@ -21,7 +21,7 @@ export default function CompanyCard({ id, name, category, description, imageUrl 
                 <h3 className="company-name">{name}</h3>
                 <p className="company-desc">{description}</p>
                 <Link to={`/companies/${id}`} className="company-link">
-                    Explore Subsidiary <ArrowUpRight className="link-icon" size={18} />
+                    Explore Division <ArrowUpRight className="link-icon" size={18} />
                 </Link>
             </div>
         </div>

@@ -13,11 +13,11 @@
 }
 
 .navbar.scrolled {
-    background: rgba(3, 4, 11, 0.85);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    background: rgba(17, 17, 17, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--color-border);
     height: 70px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
 }
 
 .navbar-container {
@@ -30,10 +30,17 @@
 .navbar-logo {
     display: flex;
     align-items: center;
+    gap: 10px;
     font-family: var(--font-heading);
-    font-size: 1.8rem;
-    font-weight: 800;
-    letter-spacing: -0.02em;
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.logo-img {
+    height: 32px;
+    object-fit: contain;
 }
 
 .logo-text {
@@ -41,7 +48,7 @@
 }
 
 .logo-accent {
-    color: var(--color-primary);
+    display: none;
 }
 
 .navbar-links {
@@ -52,11 +59,13 @@
 
 .nav-link {
     font-family: var(--font-body);
-    font-size: 1rem;
+    font-size: 0.95rem;
     font-weight: 500;
     color: var(--color-text-muted);
     position: relative;
     padding: 8px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
 .nav-link:hover,
@@ -70,8 +79,8 @@
     bottom: 0;
     left: 0;
     width: 100%;
-    height: 2px;
-    background: var(--color-primary);
+    height: 1px;
+    background: var(--color-text);
     transform: scaleX(0);
     transform-origin: right;
     transition: transform var(--transition-normal);
@@ -85,7 +94,9 @@
 
 .btn-sm {
     padding: 10px 24px;
-    font-size: 0.95rem;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
 .mobile-only {
@@ -102,25 +113,27 @@
     top: var(--header-height);
     left: 0;
     width: 100%;
-    background: rgba(3, 4, 11, 0.98);
-    backdrop-filter: blur(20px);
+    background: #111111;
     padding: 2rem 5%;
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid var(--color-border);
     animation: slideDown 0.3s ease forwards;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
 }
 
 .mobile-link {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
     font-family: var(--font-heading);
-    font-weight: 600;
+    font-weight: 500;
     color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
 .mobile-link.active {
-    color: var(--color-primary);
+    color: var(--color-text);
 }
 
 .mt-4 {

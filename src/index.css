@@ -1,18 +1,20 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
 
 :root {
-  --color-bg: #03040b;
-  --color-bg-light: #0d111c;
-  --color-border: #1d2334;
-  --color-primary: #3b82f6; /* Premium Blue */
-  --color-accent: #06b6d4; /* Cyan accent */
-  --color-gold: #c6a87c;
-  --color-text: #f8fafc;
-  --color-text-muted: #94a3b8;
-  
+  --color-bg: #111111;
+  /* Premium Dark Background */
+  --color-bg-light: #1a1a1a;
+  --color-border: #333333;
+  --color-primary: #C5A059;
+  /* Maatra Gold */
+  --color-accent: #8b7541;
+  /* Darker Gold accent */
+  --color-text: #ffffff;
+  --color-text-muted: #a0a0a0;
+
   --font-heading: 'Outfit', sans-serif;
   --font-body: 'Inter', sans-serif;
-  
+
   --header-height: 80px;
 
   --transition-fast: 0.2s ease;
@@ -35,7 +37,12 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-heading);
   font-weight: 700;
   line-height: 1.2;
@@ -85,25 +92,15 @@ button {
   font-size: clamp(1.5rem, 3vw, 2.5rem);
 }
 
-.text-gradient {
-  background: linear-gradient(135deg, var(--color-text) 0%, var(--color-text-muted) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.text-gradient-primary {
-  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+.solid-text-primary {
+  color: var(--color-primary);
 }
 
 .glass-panel {
-  background: rgba(13, 17, 28, 0.4);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.05);
-  border-radius: 16px;
+  background: #1a1a1a;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
 }
 
 .btn {
@@ -112,34 +109,38 @@ button {
   justify-content: center;
   padding: 14px 28px;
   font-weight: 600;
-  border-radius: 8px;
+  border-radius: 4px;
   transition: all var(--transition-normal);
   font-size: 1rem;
   gap: 10px;
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
-  color: white;
-  box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+  background: var(--color-text);
+  /* White */
+  color: var(--color-bg);
+  /* Dark */
 }
 
 .btn-primary:hover {
-  box-shadow: 0 0 30px rgba(59, 130, 246, 0.5);
+  background: var(--color-primary);
+  /* Gold */
+  color: #111111;
   transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(197, 160, 89, 0.2);
 }
 
 .btn-outline {
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-text);
   color: var(--color-text);
   background: transparent;
 }
 
 .btn-outline:hover {
-  background: var(--color-border);
+  background: var(--color-text);
+  color: var(--color-bg);
 }
 
-/* Page transitions overlay inside App */
 .page-transition-overlay {
   position: fixed;
   top: 0;
@@ -155,13 +156,16 @@ button {
 ::-webkit-scrollbar {
   width: 8px;
 }
+
 ::-webkit-scrollbar-track {
   background: var(--color-bg);
 }
+
 ::-webkit-scrollbar-thumb {
   background: var(--color-border);
   border-radius: 4px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-primary);
 }

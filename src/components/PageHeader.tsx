@@ -8,7 +8,7 @@ interface PageHeaderProps {
     bgImage?: string;
 }
 
-export default function PageHeader({ title, subtitle, bgImage = 'https://images.unsplash.com/photo-1554260570-e9689a3418b8?q=80&w=2082&auto=format&fit=crop' }: PageHeaderProps) {
+export default function PageHeader({ title, subtitle, bgImage = 'https://images.unsplash.com/photo-1555507036-ab1d4075cfff?q=80&w=2081&auto=format&fit=crop' }: PageHeaderProps) {
     const headerRef = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
@@ -32,8 +32,8 @@ export default function PageHeader({ title, subtitle, bgImage = 'https://images.
                 <div className="page-header-overlay"></div>
             </div>
             <div className="container page-header-content">
-                <h1 className="title-lg page-header-stagger text-gradient">{title}</h1>
-                <p className="page-header-desc page-header-stagger">{subtitle}</p>
+                <h1 className="title-lg page-header-stagger" style={{ color: 'white' }}>{title}</h1>
+                <p className="page-header-desc page-header-stagger" style={{ color: 'rgba(255,255,255,0.8)' }}>{subtitle}</p>
             </div>
         </div>
     );

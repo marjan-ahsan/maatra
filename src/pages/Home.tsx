@@ -1,42 +1,27 @@
-import { useEffect, useRef } from 'react';
+import { useEffect } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Hero from '../components/Hero';
 import CompanyCard from '../components/CompanyCard';
+import bannerImg from '../assets/banner.jpg';
 import './Home.css';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const subsidiaries = [
     {
-        id: 'tech',
-        name: 'BizFusionX Technology',
-        category: 'IT & Software',
-        description: 'Providing bleeding-edge enterprise software solutions, AI integration, and digital transformation for global corporations.',
-        imageUrl: 'https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070&auto=format&fit=crop'
-    },
-    {
-        id: 'energy',
-        name: 'BizFusionX Energy',
-        category: 'Renewable Resources',
-        description: 'Leading the transition to sustainable energy with massive solar arrays, wind farms, and next-gen grid infrastructure.',
-        imageUrl: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=2070&auto=format&fit=crop'
-    },
-    {
-        id: 'real-estate',
-        name: 'BizFusionX Real Estate',
-        category: 'Development',
-        description: 'Developing iconic commercial towers and sustainable luxury residential projects in major global hubs.',
-        imageUrl: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop'
+        id: 'uppercrust',
+        name: 'UpperCrust Patisserie',
+        category: 'Flagship F&B',
+        description: 'An elite culinary destination in Dhaka, offering world-class baked goods, artisanal breads, and a refined dining experience.',
+        imageUrl: bannerImg
     }
 ];
 
 export default function Home() {
-    const coreRef = useRef<HTMLDivElement>(null);
-
     useEffect(() => {
         const ctx = gsap.context(() => {
-            // Animate Section Titles
+            // Fade up section headers
             gsap.utils.toArray('.section-header').forEach((header: any) => {
                 gsap.fromTo(
                     header,
@@ -54,37 +39,6 @@ export default function Home() {
                 );
             });
 
-            // Animate the company cards
-            gsap.fromTo(
-                '.company-grid .company-card',
-                { y: 50, opacity: 0 },
-                {
-                    y: 0,
-                    opacity: 1,
-                    duration: 0.8,
-                    stagger: 0.2,
-                    ease: 'power3.out',
-                    scrollTrigger: {
-                        trigger: '.company-grid',
-                        start: 'top 75%',
-                    }
-                }
-            );
-
-            // Parallax effect for "Core Values" background
-            if (coreRef.current) {
-                gsap.to('.core-bg-parallax', {
-                    yPercent: 30,
-                    ease: 'none',
-                    scrollTrigger: {
-                        trigger: coreRef.current,
-                        start: 'top bottom',
-                        end: 'bottom top',
-                        scrub: true,
-                    }
-                });
-            }
-
         });
 
         return () => ctx.revert();
@@ -95,48 +49,45 @@ export default function Home() {
             <Hero />
 
             {/* Companies Section */}
-            <section className="section bg-dark">
-                <div className="container">
+            <section className="horizontal-section">
+                <div className="container" style={{ paddingBottom: '20px' }}>
                     <div className="section-header">
-                        <h2 className="title-md">Our <span className="text-gradient">Subsidiaries</span></h2>
-                        <p className="section-desc">A diversified portfolio delivering excellence across major industries worldwide.</p>
+                        <h2 className="title-md">Our <span className="solid-text-primary">Portfolio</span></h2>
+                        <p className="section-desc">From our flagship patisserie to expansive retail ventures, experience the Maatra standard.</p>
                     </div>
+                </div>
 
-                    <div className="company-grid">
+                <div className="scroll-wrapper">
+                    <div className="horizontal-list">
                         {subsidiaries.map(sub => (
-                            <CompanyCard key={sub.id} {...sub} />
+                            <div className="horizontal-item" key={sub.id}>
+                                <CompanyCard {...sub} />
+                            </div>
                         ))}
                     </div>
                 </div>
             </section>
 
             {/* Core Principles */}
-            <section className="section core-section" ref={coreRef}>
-                <div className="core-bg">
-                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2070&auto=format&fit=crop" alt="Corporate background" className="core-bg-parallax" />
-                    <div className="core-overlay"></div>
-                </div>
+            <section className="section core-section" style={{ backgroundColor: 'var(--color-bg-light)' }}>
                 <div className="container">
                     <div className="section-header center">
-                        <h2 className="title-md">The <span className="text-gradient-primary">Pillars</span> of BizFusionX</h2>
-                        <p className="section-desc text-center">Built on uncompromising standards and a vision for continuous evolution.</p>
+                        <h2 className="title-md">The <span className="solid-text-primary">Philosophy</span></h2>
+                        <p className="section-desc text-center">We believe true luxury is a blend of unmatched quality and timeless aesthetics.</p>
                     </div>
 
                     <div className="core-grid">
-                        <div className="core-card glass-panel">
-                            <div className="core-icon-wrapper">🚀</div>
-                            <h3 className="core-title">Innovation First</h3>
-                            <p className="core-desc">Continuously pushing boundaries and redefining industry standards with futuristic tech and strategies.</p>
+                        <div className="core-card">
+                            <h3 className="core-title">Exquisite Craftsmanship</h3>
+                            <p className="core-desc">Whether baking a croissant or designing a retail space, every detail is meticulously perfected.</p>
                         </div>
-                        <div className="core-card glass-panel">
-                            <div className="core-icon-wrapper">🌍</div>
-                            <h3 className="core-title">Global Impact</h3>
-                            <p className="core-desc">Creating scalable solutions that solve real-world problems while driving community ecosystems forward.</p>
+                        <div className="core-card">
+                            <h3 className="core-title">Curated Experiences</h3>
+                            <p className="core-desc">We go beyond transactions; we build environments and products that elevate everyday living.</p>
                         </div>
-                        <div className="core-card glass-panel">
-                            <div className="core-icon-wrapper">⚖️</div>
-                            <h3 className="core-title">Integrity Always</h3>
-                            <p className="core-desc">Upholding the highest ethical business standards, transparency, and accountability across all operations.</p>
+                        <div className="core-card">
+                            <h3 className="core-title">Sustainable Expansion</h3>
+                            <p className="core-desc">Growing our portfolio purposefully ensures that our high standards scale seamlessly.</p>
                         </div>
                     </div>
                 </div>
@@ -145,10 +96,10 @@ export default function Home() {
             {/* CTA Section */}
             <section className="section cta-section">
                 <div className="container">
-                    <div className="cta-box glass-panel">
-                        <h2 className="title-md">Ready to build the <span className="text-gradient-primary">future together?</span></h2>
-                        <p className="cta-desc">Partner with a conglomerate that knows no bounds. Discover how BizFusionX can scale your vision.</p>
-                        <button className="btn btn-primary mt-4">Contact Our Corporate Team</button>
+                    <div className="cta-box">
+                        <h2 className="title-md">Venture into the <span className="solid-text-primary">Extraordinary.</span></h2>
+                        <p className="cta-desc">Discover partnership opportunities with one of the region's fastest-growing retail groups.</p>
+                        <button className="btn btn-primary mt-4">Contact Corporate Office</button>
                     </div>
                 </div>
             </section>

@@ -4,46 +4,46 @@ export default function Contact() {
     return (
         <div className="contact-page">
             <PageHeader
-                title="Global Reach"
-                subtitle="Connect with our corporate headquarters or explore collaboration opportunities with our subsidiaries."
-                bgImage="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop"
+                title="Connect With Us"
+                subtitle="Reach out for partnerships, inquiries, and corporate relations."
+                bgImage="https://images.unsplash.com/photo-1505935428862-770b6f24f629?q=80&w=2067&auto=format&fit=crop"
             />
             <section className="section container" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'start' }}>
-                <div className="contact-info glass-panel" style={{ padding: '40px' }}>
-                    <h2 className="title-md mb-4" style={{ marginBottom: '20px' }}>Corporate HQ</h2>
-                    <p style={{ color: 'var(--color-text-muted)', marginBottom: '30px' }}>
-                        BizFusionX Tower, 100 Innovation Avenue<br />
-                        Financial District, Global City, GC 10001
+                <div className="contact-info" style={{ padding: '40px', background: '#1a1a1a', border: '1px solid var(--color-border)', borderRadius: '8px' }}>
+                    <h2 className="title-md mb-4" style={{ marginBottom: '20px', color: 'var(--color-text)' }}>Corporate Office</h2>
+                    <p style={{ color: 'var(--color-text-muted)', marginBottom: '30px', fontSize: '1.1rem' }}>
+                        House-116, Road-11 (4th floor)<br />
+                        Block-E, Banani, Dhaka-1213
                     </p>
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
                         <div>
-                            <strong style={{ display: 'block', color: 'var(--color-text)' }}>General Inquiries</strong>
-                            <a href="mailto:info@bizfusionx.com" style={{ color: 'var(--color-primary)' }}>info@bizfusionx.com</a>
+                            <strong style={{ display: 'block', color: 'var(--color-text)', textTransform: 'uppercase', fontSize: '0.85rem', letterSpacing: '1px', marginBottom: '4px' }}>General Inquiries</strong>
+                            <a href="mailto:info@maatraretail.com" style={{ color: 'var(--color-primary)', fontWeight: '500' }}>info@maatraretail.com</a>
                         </div>
                         <div>
-                            <strong style={{ display: 'block', color: 'var(--color-text)' }}>Investor Relations</strong>
-                            <a href="mailto:investors@bizfusionx.com" style={{ color: 'var(--color-primary)' }}>investors@bizfusionx.com</a>
+                            <strong style={{ display: 'block', color: 'var(--color-text)', textTransform: 'uppercase', fontSize: '0.85rem', letterSpacing: '1px', marginBottom: '4px' }}>Media & Partnerships</strong>
+                            <a href="mailto:partnerships@maatraretail.com" style={{ color: 'var(--color-primary)', fontWeight: '500' }}>partnerships@maatraretail.com</a>
                         </div>
                         <div>
-                            <strong style={{ display: 'block', color: 'var(--color-text)' }}>Phone</strong>
-                            <a href="tel:+18005550199" style={{ color: 'var(--color-primary)' }}>+1 (800) 555-0199</a>
+                            <strong style={{ display: 'block', color: 'var(--color-text)', textTransform: 'uppercase', fontSize: '0.85rem', letterSpacing: '1px', marginBottom: '4px' }}>Phone</strong>
+                            <a href="tel:+8801700000000" style={{ color: 'var(--color-primary)', fontWeight: '500' }}>+880 (17) 0000-0000</a>
                         </div>
                     </div>
                 </div>
 
-                <div className="contact-form glass-panel" style={{ padding: '40px' }}>
-                    <h2 className="title-md" style={{ marginBottom: '30px' }}>Send a Message</h2>
+                <div className="contact-form" style={{ padding: '40px', background: '#1a1a1a', border: '1px solid var(--color-border)', borderRadius: '8px' }}>
+                    <h2 className="title-md" style={{ marginBottom: '30px', color: 'var(--color-text)' }}>Send an Inquiry</h2>
                     <form style={{ display: 'flex', flexDirection: 'column', gap: '20px' }} onSubmit={(e) => e.preventDefault()}>
-                        <input type="text" placeholder="Full Name" style={{ padding: '15px', background: 'rgba(0,0,0,0.3)', border: '1px solid rgba(255,255,255,0.1)', color: 'white', borderRadius: '8px', fontFamily: 'var(--font-body)' }} />
-                        <input type="email" placeholder="Corporate Email Address" style={{ padding: '15px', background: 'rgba(0,0,0,0.3)', border: '1px solid rgba(255,255,255,0.1)', color: 'white', borderRadius: '8px', fontFamily: 'var(--font-body)' }} />
-                        <select style={{ padding: '15px', background: 'rgba(0,0,0,0.3)', border: '1px solid rgba(255,255,255,0.1)', color: 'var(--color-text-muted)', borderRadius: '8px', fontFamily: 'var(--font-body)' }}>
+                        <input type="text" placeholder="Full Name" style={{ padding: '16px', background: '#111111', border: '1px solid var(--color-border)', color: 'var(--color-text)', borderRadius: '4px', fontFamily: 'var(--font-body)', outline: 'none' }} />
+                        <input type="email" placeholder="Email Address" style={{ padding: '16px', background: '#111111', border: '1px solid var(--color-border)', color: 'var(--color-text)', borderRadius: '4px', fontFamily: 'var(--font-body)', outline: 'none' }} />
+                        <select style={{ padding: '16px', background: '#111111', border: '1px solid var(--color-border)', color: 'var(--color-text-muted)', borderRadius: '4px', fontFamily: 'var(--font-body)', outline: 'none' }}>
                             <option>General Inquiry</option>
-                            <option>Partnership Proposal</option>
-                            <option>Media & Press</option>
-                            <option>Career Opportunities</option>
+                            <option>Corporate Partnership</option>
+                            <option>Vendor Relations</option>
+                            <option>Careers</option>
                         </select>
-                        <textarea placeholder="Your Message" rows={5} style={{ padding: '15px', background: 'rgba(0,0,0,0.3)', border: '1px solid rgba(255,255,255,0.1)', color: 'white', borderRadius: '8px', fontFamily: 'var(--font-body)', resize: 'vertical' }}></textarea>
-                        <button type="submit" className="btn btn-primary" style={{ width: '100%', padding: '15px' }}>Submit Inquiry</button>
+                        <textarea placeholder="Your Message" rows={5} style={{ padding: '16px', background: '#111111', border: '1px solid var(--color-border)', color: 'var(--color-text)', borderRadius: '4px', fontFamily: 'var(--font-body)', resize: 'vertical', outline: 'none' }}></textarea>
+                        <button type="submit" className="btn btn-primary" style={{ width: '100%', padding: '16px', textTransform: 'uppercase', letterSpacing: '1px' }}>Submit Message</button>
                     </form>
                 </div>
             </section>

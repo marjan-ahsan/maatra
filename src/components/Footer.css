@@ -1,20 +1,8 @@
 .footer {
-    background-color: var(--color-bg-light);
+    background-color: var(--color-bg);
     padding: 100px 0 40px;
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    border-top: 1px solid var(--color-border);
     position: relative;
-    overflow: hidden;
-}
-
-.footer::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 30%;
-    width: 40%;
-    height: 2px;
-    background: linear-gradient(90deg, transparent, var(--color-primary), transparent);
-    opacity: 0.5;
 }
 
 .footer-top {
@@ -32,7 +20,7 @@
 
 .footer-desc {
     color: var(--color-text-muted);
-    font-size: 1rem;
+    font-size: 0.95rem;
     line-height: 1.8;
     max-width: 300px;
 }
@@ -46,29 +34,31 @@
 .social-icon {
     width: 40px;
     height: 40px;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.03);
+    border-radius: 4px;
+    background: var(--color-bg-light);
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--color-text-muted);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
     transition: all var(--transition-fast);
 }
 
 .social-icon:hover {
-    background: var(--color-primary);
+    background: var(--color-text);
     color: white;
-    border-color: var(--color-primary);
+    border-color: var(--color-text);
     transform: translateY(-3px);
 }
 
 .footer-title {
     color: var(--color-text);
     font-family: var(--font-heading);
-    font-size: 1.25rem;
+    font-size: 1.1rem;
     margin-bottom: 2rem;
     font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 
 .footer-list {
@@ -80,7 +70,7 @@
 
 .footer-list a {
     color: var(--color-text-muted);
-    font-size: 1rem;
+    font-size: 0.95rem;
     transition: all var(--transition-fast);
     display: inline-block;
 }
@@ -98,10 +88,10 @@
 
 .newsletter-form {
     display: flex;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 8px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
     overflow: hidden;
-    background: rgba(0, 0, 0, 0.2);
+    background: #ffffff;
 }
 
 .newsletter-input {
@@ -115,12 +105,12 @@
 }
 
 .newsletter-input::placeholder {
-    color: rgba(255, 255, 255, 0.3);
+    color: #a0a0a0;
 }
 
 .newsletter-btn {
-    background: var(--color-primary);
-    color: white;
+    background: var(--color-text);
+    color: var(--color-bg);
     width: 50px;
     display: flex;
     align-items: center;
@@ -129,7 +119,7 @@
 }
 
 .newsletter-btn:hover {
-    background: var(--color-accent);
+    background: var(--color-primary);
 }
 
 .footer-bottom {
@@ -137,9 +127,9 @@
     justify-content: space-between;
     align-items: center;
     padding-top: 30px;
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
-    color: rgba(255, 255, 255, 0.4);
-    font-size: 0.9rem;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
 }
 
 .footer-bottom-links {
@@ -148,7 +138,7 @@
 }
 
 .footer-bottom-links a {
-    color: rgba(255, 255, 255, 0.4);
+    color: var(--color-text-muted);
 }
 
 .footer-bottom-links a:hover {
