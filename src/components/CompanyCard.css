@@ -1,0 +1,96 @@
+.company-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: all var(--transition-normal);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    background: rgba(13, 17, 28, 0.6);
+}
+
+.company-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(59, 130, 246, 0.4);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.company-img-wrapper {
+    position: relative;
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+}
+
+.company-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.company-card:hover .company-img {
+    transform: scale(1.1);
+}
+
+.company-category {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: rgba(3, 4, 11, 0.8);
+    backdrop-filter: blur(8px);
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.company-content {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.company-name {
+    font-size: 1.5rem;
+    font-family: var(--font-heading);
+    margin-bottom: 12px;
+    color: var(--color-text);
+    transition: color var(--transition-fast);
+}
+
+.company-card:hover .company-name {
+    color: var(--color-primary);
+}
+
+.company-desc {
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 24px;
+    flex: 1;
+}
+
+.company-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-text);
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all var(--transition-fast);
+    margin-top: auto;
+}
+
+.link-icon {
+    transition: transform var(--transition-fast);
+}
+
+.company-link:hover {
+    color: var(--color-primary);
+}
+
+.company-link:hover .link-icon {
+    transform: translate(3px, -3px);
+}
